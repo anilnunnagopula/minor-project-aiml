@@ -1,6 +1,5 @@
 
 # minor-project-aiml
-=======
 # Real-Time Face Recognition Attendance System
 
 A final year BTech project that uses a webcam to automatically recognize faces
